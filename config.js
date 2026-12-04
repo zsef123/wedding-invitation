@@ -67,31 +67,31 @@ window.WEDDING_CONFIG = {
     // assets/images/의 파일을 교체하거나 각 src를 새 경로로 변경합니다.
     // position은 이미지의 중심 위치입니다. 예시 "50% 40%".
     hero: {
-      src: "assets/images/hero.webp",
-      alt: "햇살이 드는 돌담길에서 서로를 바라보는 두 사람",
+      src: "assets/images/hero.webp?v=studio1",
+      alt: "작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑",
       position: "50% 50%",
     },
     gallery: [
       {
-        src: "assets/images/gallery-main.webp",
-        alt: "나란히 손을 잡고 걷는 두 사람",
+        src: "assets/images/gallery-main.webp?v=studio1",
+        alt: "어깨 너머로 돌아보는 신부",
         position: "50% 50%",
       },
       {
-        src: "assets/images/gallery-hands.webp",
-        alt: "서로 맞잡은 두 사람의 손",
-        position: "50% 50%",
+        src: "assets/images/gallery-hands.webp?v=studio1",
+        alt: "흰 부케를 들고 선 신부의 전신 모습",
+        position: "50% 100%",
       },
       {
-        src: "assets/images/gallery-couple.webp",
-        alt: "서로를 바라보며 웃는 두 사람",
+        src: "assets/images/gallery-couple.webp?v=studio1",
+        alt: "리본 장식 드레스를 입고 앉아 고개를 숙인 신부",
         position: "50% 50%",
       },
     ],
     closing: {
-      src: "assets/images/closing.webp",
-      alt: "햇살이 드는 길을 함께 걸어가는 두 사람의 뒷모습",
-      position: "50% 50%",
+      src: "assets/images/closing.webp?v=studio1",
+      alt: "손을 맞대고 카메라를 바라보는 신랑과 신부",
+      position: "50% 0%",
     },
   },
 

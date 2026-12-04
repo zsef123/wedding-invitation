@@ -18,17 +18,17 @@
 
 ## 사진 교체
 
-현재 사진은 디자인 확인용으로 생성한 이미지입니다. 아래 파일을 원하는 사진으로 교체하거나 `config.js`의 사진 경로를 수정합니다.
+첨부한 웨딩 사진 다섯 장을 다음 순서로 배치했습니다.
 
 | 파일 | 위치 |
 | --- | --- |
-| `assets/images/hero.webp` | 표지 세로 사진 |
-| `assets/images/gallery-main.webp` | 갤러리 큰 사진 |
-| `assets/images/gallery-hands.webp` | 갤러리 왼쪽 사진 |
-| `assets/images/gallery-couple.webp` | 갤러리 오른쪽 사진 |
-| `assets/images/closing.webp` | 마지막 인사 사진 |
+| `assets/images/hero.webp` | 표지 · 꽃다발을 든 신랑 |
+| `assets/images/gallery-main.webp` | 갤러리 큰 사진 · 어깨 너머로 돌아보는 신부 |
+| `assets/images/gallery-hands.webp` | 갤러리 왼쪽 · 부케를 든 신부의 전신 |
+| `assets/images/gallery-couple.webp` | 갤러리 오른쪽 · 리본 드레스를 입고 앉은 신부 |
+| `assets/images/closing.webp` | 마지막 인사 · 신랑과 신부 |
 
-JPG, PNG, WebP를 사용할 수 있습니다. 새 파일명을 사용하면 설정의 경로도 함께 변경합니다. 표지에는 세로 사진, 갤러리 큰 사진과 마무리에는 가로 사진이 어울립니다.
+공유 미리보기에는 마지막 인사 사진을 가로로 자른 `assets/images/social.jpg`(1200×630px)를 사용합니다. 사진을 교체할 때는 `config.js`와 `index.html`의 경로, 버전 값, 사진 설명을 함께 수정합니다. 표지에는 세로 사진, 갤러리 큰 사진과 마무리에는 가로 사진이 어울립니다.
 
 ## 로컬 확인
 
