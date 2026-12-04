@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fcfaf7">
+    <meta name="description" content="저희 결혼식에 초대합니다. 함께해 주시는 마음에 감사드립니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="우리의 결혼식에 초대합니다">
+    <meta property="og:description" content="함께해 주시는 마음에 감사드립니다.">
+    <meta property="og:url" content="https://zsef123.github.io/wedding-invitation/">
+    <meta property="og:image" content="https://zsef123.github.io/wedding-invitation/assets/images/social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="960">
+    <meta property="og:image:alt" content="햇살 아래 함께하는 두 사람">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://zsef123.github.io/wedding-invitation/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+    <title>우리의 결혼식에 초대합니다</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#location">예식 장소 바로 보기</a>
+    <main class="invitation">
+      <header class="cover">
+        <img id="hero-photo" class="hero-photo" src="assets/images/hero.webp" alt="햇살이 드는 돌담길에서 서로를 바라보는 두 사람" width="1086" height="1448" fetchpriority="high">
+        <div class="cover-details inset">
+          <h1 id="couple-names" class="couple-names">지훈 · 서연</h1>
+          <span class="short-rule" aria-hidden="true"></span>
+          <p class="cover-date"><time id="cover-date" datetime="2027-03-06T14:00:00+09:00">2027. 03. 06. 토요일 오후 2시</time></p>
+          <p id="cover-venue">온유정원</p>
+        </div>
+      </header>
+
+      <section class="invitation-section inset" aria-labelledby="invitation-title">
+        <h2 id="invitation-title">함께하는 날</h2>
+        <div id="invitation-copy" class="invitation-copy">
+          <p>함께하는 일상이 좋아<br>평생을 약속합니다.</p>
+          <p>저희의 시작을<br>함께 축하해 주세요.</p>
+        </div>
+        <div class="families">
+          <p id="groom-family">○○○ · ○○○의 아들 <strong>지훈</strong></p>
+          <p id="bride-family">○○○ · ○○○의 딸 <strong>서연</strong></p>
+        </div>
+        <div class="button-pair contacts">
+          <a id="groom-contact" class="outline-button" href="#" aria-disabled="true">신랑에게 연락</a>
+          <a id="bride-contact" class="outline-button" href="#" aria-disabled="true">신부에게 연락</a>
+        </div>
+        <div id="gallery" class="gallery" aria-label="웨딩 사진">
+          <button class="gallery-photo" type="button" data-photo-index="0" aria-label="사진 크게 보기, 나란히 손을 잡고 걷는 두 사람">
+            <img src="assets/images/gallery-main.webp" alt="나란히 손을 잡고 걷는 두 사람" width="800" height="533" loading="lazy" decoding="async">
+          </button>
+          <button class="gallery-photo" type="button" data-photo-index="1" aria-label="사진 크게 보기, 서로 맞잡은 두 사람의 손">
+            <img src="assets/images/gallery-hands.webp" alt="서로 맞잡은 두 사람의 손" width="800" height="800" loading="lazy" decoding="async">
+          </button>
+          <button class="gallery-photo" type="button" data-photo-index="2" aria-label="사진 크게 보기, 서로를 바라보며 웃는 두 사람">
+            <img src="assets/images/gallery-couple.webp" alt="서로를 바라보며 웃는 두 사람" width="800" height="800" loading="lazy" decoding="async">
+          </button>
+        </div>
+      </section>
+
+      <section id="location" class="location-section inset" aria-labelledby="location-title">
+        <h2 id="location-title">오시는 길</h2>
+        <p class="ceremony-date"><time id="ceremony-date" datetime="2027-03-06T14:00:00+09:00">2027년 3월 6일 토요일</time><br><span id="ceremony-time">오후 2시</span></p>
+        <h3 id="venue-name" class="venue-name">온유정원</h3>
+        <p id="venue-address" class="venue-address">[예식장 주소]</p>
+        <div id="venue-map" class="venue-map"><p>지도 영역</p></div>
+        <div class="button-pair map-actions">
+          <a id="naver-map" class="outline-button" href="#" aria-disabled="true">네이버지도</a>
+          <a id="kakao-map" class="outline-button" href="#" aria-disabled="true">카카오맵</a>
+        </div>
+        <div class="travel-info">
+          <div>
+            <h3 id="transit-title">대중교통</h3>
+            <p id="transit-info">[지하철·버스 안내]</p>
+          </div>
+          <div>
+            <h3 id="parking-title">주차</h3>
+            <p id="parking-info">[주차 위치·무료 주차 안내]</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="gift-section inset" aria-labelledby="gift-title">
+        <h2 id="gift-title">마음 전하실 곳</h2>
+        <p id="gift-description" class="gift-description">축하해 주시는 마음에 감사드립니다.</p>
+        <div class="account-groups">
+          <details>
+            <summary><span id="groom-accounts-label">신랑 측 계좌</span><span class="expand-mark" aria-hidden="true"></span></summary>
+            <div id="groom-accounts" class="account-list"><p class="empty-account">계좌 정보 준비 중</p></div>
+          </details>
+          <details>
+            <summary><span id="bride-accounts-label">신부 측 계좌</span><span class="expand-mark" aria-hidden="true"></span></summary>
+            <div id="bride-accounts" class="account-list"><p class="empty-account">계좌 정보 준비 중</p></div>
+          </details>
+        </div>
+        <footer class="closing">
+          <img id="closing-photo" class="closing-photo" src="assets/images/closing.webp" alt="햇살이 드는 길을 함께 걸어가는 두 사람의 뒷모습" width="800" height="533" loading="lazy" decoding="async">
+          <p id="closing-copy" class="closing-copy">보내주신 마음을 기억하며<br>다정하게 잘 살겠습니다.</p>
+          <p id="closing-names" class="closing-names">지훈 · 서연</p>
+          <button id="share-button" class="outline-button share-button" type="button">초대장 공유</button>
+        </footer>
+      </section>
+      <noscript><p class="noscript-notice inset">연락·지도·사진 확대·공유 기능을 사용하려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+    </main>
+
+    <dialog id="photo-dialog" class="photo-dialog" aria-label="웨딩 사진 크게 보기">
+      <div class="photo-dialog-toolbar"><button id="close-photo" class="dialog-button" type="button" autofocus>닫기</button></div>
+      <img id="large-photo" class="large-photo" alt="">
+      <div class="photo-dialog-controls">
+        <button id="previous-photo" class="dialog-button" type="button" aria-label="이전 사진">← 이전</button>
+        <span id="photo-counter" aria-live="polite" aria-atomic="true"></span>
+        <button id="next-photo" class="dialog-button" type="button" aria-label="다음 사진">다음 →</button>
+      </div>
+    </dialog>
+
+    <dialog id="copy-dialog" class="copy-dialog" aria-labelledby="copy-dialog-title">
+      <form method="dialog">
+        <h2 id="copy-dialog-title">복사할 내용</h2>
+        <p>아래 내용을 길게 눌러 복사해 주세요.</p>
+        <textarea id="copy-value" rows="3" readonly aria-label="복사할 내용"></textarea>
+        <button class="outline-button" type="submit">닫기</button>
+      </form>
+    </dialog>
+    <p id="status-message" class="status-message" role="status" aria-live="polite" aria-atomic="true"></p>
+  </body>
+</html>
