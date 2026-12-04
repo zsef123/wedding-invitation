@@ -45,7 +45,11 @@
   function setPhoto(image, photo) {
     image.src = safeUrl(photo.src, true);
     image.alt = photo.alt || "웨딩 사진";
-    image.style.objectPosition = photo.position || "50% 50%";
+    image.style.objectPosition = photo.position || "";
+    if (photo.width && photo.height) {
+      image.width = photo.width;
+      image.height = photo.height;
+    }
   }
 
   function formatCeremony() {
@@ -206,10 +210,9 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "gallery-photo";
+      if (/^portrait-[a-z]+$/.test(photo.frameClass)) button.classList.add(photo.frameClass);
       button.setAttribute("aria-label", `사진 크게 보기, ${photo.alt || `웨딩 사진 ${index + 1}`}`);
       const image = document.createElement("img");
-      image.width = 800;
-      image.height = index === 0 ? 533 : 800;
       image.loading = "lazy";
       image.decoding = "async";
       setPhoto(image, photo);

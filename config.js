@@ -64,34 +64,49 @@ window.WEDDING_CONFIG = {
   },
 
   photos: {
-    // assets/images/의 파일을 교체하거나 각 src를 새 경로로 변경합니다.
-    // position은 이미지의 중심 위치입니다. 예시 "50% 40%".
+    // 사진을 바꾸면 src, alt, width, height를 새 파일에 맞춥니다.
+    // 갤러리의 frameClass는 썸네일 구도를 지정합니다.
     hero: {
-      src: "assets/images/hero.webp?v=studio1",
-      alt: "작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑",
-      position: "50% 50%",
+      src: "assets/images/closing.webp?v=studio1",
+      alt: "손을 맞대고 카메라를 바라보는 신랑과 신부",
+      width: 1536,
+      height: 1024,
     },
     gallery: [
       {
+        src: "assets/images/hero.webp?v=studio1",
+        alt: "작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑",
+        width: 1025,
+        height: 1536,
+        frameClass: "portrait-groom",
+      },
+      {
         src: "assets/images/gallery-main.webp?v=studio1",
         alt: "어깨 너머로 돌아보는 신부",
-        position: "50% 50%",
+        width: 1536,
+        height: 1025,
+        frameClass: "portrait-bride",
       },
       {
         src: "assets/images/gallery-hands.webp?v=studio1",
         alt: "흰 부케를 들고 선 신부의 전신 모습",
-        position: "50% 100%",
+        width: 1152,
+        height: 1536,
+        frameClass: "portrait-standing",
       },
       {
         src: "assets/images/gallery-couple.webp?v=studio1",
         alt: "리본 장식 드레스를 입고 앉아 고개를 숙인 신부",
-        position: "50% 50%",
+        width: 537,
+        height: 537,
+        frameClass: "portrait-seated",
       },
     ],
     closing: {
       src: "assets/images/closing.webp?v=studio1",
-      alt: "손을 맞대고 카메라를 바라보는 신랑과 신부",
-      position: "50% 0%",
+      alt: "결혼반지를 끼고 맞잡은 두 사람의 손",
+      width: 1536,
+      height: 1024,
     },
   },
 

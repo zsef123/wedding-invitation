@@ -67,8 +67,6 @@ p, h1, h2, h3 { margin: 0; }
 .hero-photo {
   inline-size: 100%;
   block-size: auto;
-  aspect-ratio: 4 / 7;
-  object-fit: cover;
 }
 
 .cover-details { padding-block: 1.875rem 3.5rem; }
@@ -141,15 +139,27 @@ h2 {
 .gallery-photo {
   display: block;
   min-inline-size: 0;
+  aspect-ratio: 1;
+  overflow: hidden;
   padding: 0;
   border: 0;
   border-radius: 0;
   background: #e7e1d8;
 }
 
-.gallery-photo:first-child { grid-column: 1 / -1; }
-.gallery-photo img { inline-size: 100%; block-size: auto; aspect-ratio: 1; object-fit: cover; }
-.gallery-photo:first-child img { aspect-ratio: 4 / 3; }
+.gallery-photo img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+.portrait-groom, .portrait-bride { aspect-ratio: 4 / 5; }
+.portrait-groom img {
+  object-position: center top;
+  transform: scale(1.35);
+  transform-origin: center top;
+}
+.portrait-bride img { object-position: 40% center; }
+.portrait-standing img {
+  object-position: center bottom;
+  transform: scale(1.28);
+  transform-origin: 52% bottom;
+}
 
 .location-section { padding-block: 3.25rem 4.5rem; scroll-margin-block-start: 2rem; }
 .ceremony-date { margin-block-start: 1.875rem; line-height: 1.85; }
@@ -194,7 +204,15 @@ details[open] .expand-mark::after { display: none; }
 .copy-account { flex: 0 0 auto; min-inline-size: 54px; }
 
 .closing { padding-block-start: 4rem; text-align: center; }
-.closing-photo { inline-size: 100%; block-size: auto; aspect-ratio: 5 / 3; object-fit: cover; }
+.closing-photo-frame { aspect-ratio: 2 / 1; overflow: hidden; }
+.closing-photo {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 80%;
+  transform: scale(2.23);
+  transform-origin: 61% 66%;
+}
 .closing-copy { margin-block-start: 2.5rem; line-height: 1.9; }
 .closing-names { margin-block-start: 2.125rem; font-size: 1.5rem; line-height: 1.6; }
 .share-button { inline-size: calc(100% - 2rem); margin-block-start: 3.5rem; margin-inline: auto; }

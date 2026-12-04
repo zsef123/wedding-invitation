@@ -20,16 +20,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="config.js?v=studio1" defer></script>
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=album2">
+    <script src="config.js?v=album2" defer></script>
+    <script src="app.js?v=album2" defer></script>
     <title>우리의 결혼식에 초대합니다</title>
   </head>
   <body>
     <a class="skip-link" href="#location">예식 장소 바로 보기</a>
     <main class="invitation">
       <header class="cover">
-        <img id="hero-photo" class="hero-photo" src="assets/images/hero.webp?v=studio1" alt="작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑" width="1025" height="1536" fetchpriority="high">
+        <img id="hero-photo" class="hero-photo" src="assets/images/closing.webp?v=studio1" alt="손을 맞대고 카메라를 바라보는 신랑과 신부" width="1536" height="1024" fetchpriority="high">
         <div class="cover-details inset">
           <h1 id="couple-names" class="couple-names">지훈 · 서연</h1>
           <span class="short-rule" aria-hidden="true"></span>
@@ -53,13 +53,16 @@
           <a id="bride-contact" class="outline-button" href="#" aria-disabled="true">신부에게 연락</a>
         </div>
         <div id="gallery" class="gallery" aria-label="웨딩 사진">
-          <button class="gallery-photo" type="button" data-photo-index="0" aria-label="사진 크게 보기, 어깨 너머로 돌아보는 신부">
+          <button class="gallery-photo portrait-groom" type="button" data-photo-index="0" aria-label="사진 크게 보기, 작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑">
+            <img src="assets/images/hero.webp?v=studio1" alt="작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑" width="1025" height="1536" loading="lazy" decoding="async">
+          </button>
+          <button class="gallery-photo portrait-bride" type="button" data-photo-index="1" aria-label="사진 크게 보기, 어깨 너머로 돌아보는 신부">
             <img src="assets/images/gallery-main.webp?v=studio1" alt="어깨 너머로 돌아보는 신부" width="1536" height="1025" loading="lazy" decoding="async">
           </button>
-          <button class="gallery-photo" type="button" data-photo-index="1" aria-label="사진 크게 보기, 흰 부케를 들고 선 신부의 전신 모습">
-            <img src="assets/images/gallery-hands.webp?v=studio1" alt="흰 부케를 들고 선 신부의 전신 모습" width="1152" height="1536" style="object-position: 50% 100%" loading="lazy" decoding="async">
+          <button class="gallery-photo portrait-standing" type="button" data-photo-index="2" aria-label="사진 크게 보기, 흰 부케를 들고 선 신부의 전신 모습">
+            <img src="assets/images/gallery-hands.webp?v=studio1" alt="흰 부케를 들고 선 신부의 전신 모습" width="1152" height="1536" loading="lazy" decoding="async">
           </button>
-          <button class="gallery-photo" type="button" data-photo-index="2" aria-label="사진 크게 보기, 리본 장식 드레스를 입고 앉아 고개를 숙인 신부">
+          <button class="gallery-photo portrait-seated" type="button" data-photo-index="3" aria-label="사진 크게 보기, 리본 장식 드레스를 입고 앉아 고개를 숙인 신부">
             <img src="assets/images/gallery-couple.webp?v=studio1" alt="리본 장식 드레스를 입고 앉아 고개를 숙인 신부" width="537" height="537" loading="lazy" decoding="async">
           </button>
         </div>
@@ -101,7 +104,9 @@
           </details>
         </div>
         <footer class="closing">
-          <img id="closing-photo" class="closing-photo" src="assets/images/closing.webp?v=studio1" alt="손을 맞대고 카메라를 바라보는 신랑과 신부" width="1536" height="1024" style="object-position: 50% 0%" loading="lazy" decoding="async">
+          <div class="closing-photo-frame">
+            <img id="closing-photo" class="closing-photo" src="assets/images/closing.webp?v=studio1" alt="결혼반지를 끼고 맞잡은 두 사람의 손" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
           <p id="closing-copy" class="closing-copy">보내주신 마음을 기억하며<br>다정하게 잘 살겠습니다.</p>
           <p id="closing-names" class="closing-names">지훈 · 서연</p>
           <button id="share-button" class="outline-button share-button" type="button">초대장 공유</button>
