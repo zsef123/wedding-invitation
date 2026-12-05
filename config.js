@@ -20,7 +20,7 @@ window.WEDDING_CONFIG = {
 
   ceremony: {
     // 시차가 포함된 ISO 날짜를 사용합니다. 한국 시간은 +09:00입니다.
-    dateTime: "2027-03-06T14:00:00+09:00",
+    dateTime: "2027-03-07T11:00:00+09:00",
     timeZone: "Asia/Seoul",
     venue: "더컨벤션 잠실",
     address: "서울 송파구 올림픽로 319, 교통회관",
