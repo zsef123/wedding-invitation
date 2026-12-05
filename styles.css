@@ -176,6 +176,7 @@ h2 {
   font-size: 0.875rem;
 }
 
+.venue-map:empty { display: none; }
 .venue-map img, .venue-map iframe { inline-size: 100%; block-size: 100%; min-block-size: 0; border: 0; }
 .venue-map img { object-fit: contain; }
 .map-actions { margin-block-start: 1.5rem; }

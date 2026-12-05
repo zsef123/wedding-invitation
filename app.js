@@ -77,13 +77,13 @@
     }
   }
 
-  function renderFamily(id, person) {
+  function renderFamily(id, person, role) {
     const line = element(id);
     const parents = (person.parents || []).filter(Boolean).join(" · ");
-    const prefix = parents ? `${parents}의 ${person.relationship} ` : `${person.relationship || ""} `;
+    const prefix = parents ? `${parents}의 ${person.relationship}` : role;
     const name = document.createElement("strong");
     name.textContent = person.name;
-    line.replaceChildren(document.createTextNode(prefix.trimStart()), name);
+    line.replaceChildren(document.createTextNode(`${prefix} `), name);
   }
 
   function configureLink(id, url, pendingMessage, external = false) {
@@ -131,7 +131,7 @@
       frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-popups");
       container.replaceChildren(frame);
     } else {
-      container.firstElementChild.textContent = copy.mapPlaceholder;
+      container.replaceChildren();
     }
 
     const query = encodeURIComponent((ceremony.address || "").trim());
@@ -264,10 +264,10 @@
     invitationCopy.append(paragraph);
   });
   setLines(element("closing-copy"), copy.closingLines);
-  renderFamily("groom-family", couple.groom);
-  renderFamily("bride-family", couple.bride);
-  configureLink("groom-contact", phoneUrl(couple.groom.phone), "신랑 전화번호가 준비 중입니다.");
-  configureLink("bride-contact", phoneUrl(couple.bride.phone), "신부 전화번호가 준비 중입니다.");
+  renderFamily("groom-family", couple.groom, "신랑");
+  renderFamily("bride-family", couple.bride, "신부");
+  configureLink("groom-contact", phoneUrl(couple.groom.phone), "신랑 연락처를 준비하고 있습니다.");
+  configureLink("bride-contact", phoneUrl(couple.bride.phone), "신부 연락처를 준비하고 있습니다.");
   setPhoto(element("hero-photo"), photos.hero);
   setPhoto(element("closing-photo"), photos.closing);
   formatCeremony();
@@ -299,7 +299,7 @@
     });
   });
 
-  const shareTitle = config.share?.title || `${names} 결혼식에 초대합니다`;
+  const shareTitle = config.share?.title || `${names}의 결혼식에 초대합니다`;
   document.title = shareTitle;
   const shareButton = element("share-button");
   shareButton.addEventListener("click", async () => {
@@ -315,7 +315,7 @@
       } catch (error) {
         if (error.name === "AbortError") return;
       }
-      await copyText(url, "초대장 링크를 복사했습니다.");
+      await copyText(url, "청첩장 링크를 복사했습니다.");
     } finally {
       shareButton.disabled = false;
     }

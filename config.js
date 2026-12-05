@@ -6,13 +6,13 @@ window.WEDDING_CONFIG = {
   couple: {
     groom: {
       name: "대웅",
-      parents: ["○○○", "○○○"],
+      parents: [],
       relationship: "아들",
       phone: "",
     },
     bride: {
       name: "수빈",
-      parents: ["○○○", "○○○"],
+      parents: [],
       relationship: "딸",
       phone: "",
     },
@@ -32,35 +32,34 @@ window.WEDDING_CONFIG = {
       imageAlt: "예식장 약도",
       embedUrl: "",
       // 비워 두면 주소를 이용한 지도 검색 링크가 생성됩니다.
-      naverUrl: "https://map.naver.com/p/search/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4",
-      kakaoUrl: "https://map.kakao.com/link/search/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4",
+      naverUrl: "https://map.naver.com/p/entry/place/13355247",
+      kakaoUrl: "https://map.kakao.com/link/to/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4,37.515647,127.105467",
     },
   },
 
   copy: {
-    invitationTitle: "함께하는 날",
+    invitationTitle: "초대합니다",
     // 배열 하나가 한 문단이며, 문장 사이에는 줄바꿈이 들어갑니다.
     invitationParagraphs: [
-      ["함께하는 일상이 좋아", "평생을 약속합니다."],
-      ["저희의 시작을", "함께 축하해 주세요."],
+      ["저희 두 사람이 결혼합니다."],
+      ["소중한 분들을 모시고", "그 기쁨을 함께 나누고 싶습니다."],
     ],
-    groomContact: "신랑에게 연락",
-    brideContact: "신부에게 연락",
+    groomContact: "신랑에게 전화하기",
+    brideContact: "신부에게 전화하기",
     locationTitle: "오시는 길",
-    addressPlaceholder: "[예식장 주소]",
-    mapPlaceholder: "지도 영역",
-    naverMap: "네이버지도",
-    kakaoMap: "카카오맵",
+    addressPlaceholder: "예식장 주소를 준비하고 있습니다.",
+    naverMap: "네이버지도에서 보기",
+    kakaoMap: "카카오맵 길찾기",
     transitTitle: "대중교통",
-    transitPlaceholder: "[지하철·버스 안내]",
+    transitPlaceholder: "대중교통 안내를 준비하고 있습니다.",
     parkingTitle: "주차",
-    parkingPlaceholder: "[주차 위치·무료 주차 안내]",
+    parkingPlaceholder: "주차 안내를 준비하고 있습니다.",
     giftTitle: "마음 전하실 곳",
-    giftDescription: "축하해 주시는 마음에 감사드립니다.",
+    giftDescription: "보내 주시는 마음, 소중히 간직하겠습니다.",
     groomAccounts: "신랑 측 계좌",
     brideAccounts: "신부 측 계좌",
-    closingLines: ["보내주신 마음을 기억하며", "다정하게 잘 살겠습니다."],
-    shareButton: "초대장 공유",
+    closingLines: ["함께해 주셔서 고맙습니다.", "서로 아끼며 잘 살겠습니다."],
+    shareButton: "청첩장 공유하기",
   },
 
   photos: {
@@ -120,7 +119,7 @@ window.WEDDING_CONFIG = {
   share: {
     // 제목을 비우면 두 사람의 이름으로 만들어집니다.
     title: "",
-    text: "더컨벤션 잠실에서 저희 두 사람의 결혼식을 올립니다.",
+    text: "더컨벤션 잠실에서 뵙겠습니다.",
     url: "https://zsef123.github.io/wedding-invitation/",
   },
 };
