@@ -5,13 +5,13 @@
 window.WEDDING_CONFIG = {
   couple: {
     groom: {
-      name: "지훈",
+      name: "대웅",
       parents: ["○○○", "○○○"],
       relationship: "아들",
       phone: "",
     },
     bride: {
-      name: "서연",
+      name: "수빈",
       parents: ["○○○", "○○○"],
       relationship: "딸",
       phone: "",
@@ -22,18 +22,18 @@ window.WEDDING_CONFIG = {
     // 시차가 포함된 ISO 날짜를 사용합니다. 한국 시간은 +09:00입니다.
     dateTime: "2027-03-06T14:00:00+09:00",
     timeZone: "Asia/Seoul",
-    venue: "온유정원",
-    address: "",
-    transit: "",
-    parking: "",
+    venue: "더컨벤션 잠실",
+    address: "서울 송파구 올림픽로 319, 교통회관",
+    transit: "2호선 잠실역 8번 출구에서 약 300m\n8호선 잠실역 9번 출구에서 약 30m",
+    parking: "교통회관 지상·지하 주차장을 이용해 주세요.",
     map: {
       // 약도 이미지 경로 또는 HTTPS 지도 임베드 URL 중 하나를 입력합니다.
       image: "",
       imageAlt: "예식장 약도",
       embedUrl: "",
       // 비워 두면 주소를 이용한 지도 검색 링크가 생성됩니다.
-      naverUrl: "",
-      kakaoUrl: "",
+      naverUrl: "https://map.naver.com/p/search/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4",
+      kakaoUrl: "https://map.kakao.com/link/search/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4",
     },
   },
 
@@ -120,7 +120,7 @@ window.WEDDING_CONFIG = {
   share: {
     // 제목을 비우면 두 사람의 이름으로 만들어집니다.
     title: "",
-    text: "저희 결혼식에 초대합니다.",
+    text: "더컨벤션 잠실에서 저희 두 사람의 결혼식을 올립니다.",
     url: "https://zsef123.github.io/wedding-invitation/",
   },
 };
