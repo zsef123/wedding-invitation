@@ -25,8 +25,8 @@
 | `assets/images/closing.webp` | 표지 · 신랑과 신부가 함께 찍은 가로 사진 |
 | `assets/images/hero.webp` | 갤러리 첫 줄 왼쪽 · 꽃다발을 든 신랑 |
 | `assets/images/gallery-main.webp` | 갤러리 첫 줄 오른쪽 · 어깨 너머로 돌아보는 신부 |
-| `assets/images/gallery-hands.webp` | 갤러리 둘째 줄 왼쪽 · 부케를 든 신부의 전신 |
-| `assets/images/gallery-couple.webp` | 갤러리 둘째 줄 오른쪽 · 베일을 쓰고 양손으로 턱을 괸 신부 |
+| `assets/images/gallery-hands.webp` | 갤러리 둘째 줄 왼쪽 · 베일을 쓰고 양손으로 턱을 괸 신부 |
+| `assets/images/gallery-couple.webp` | 갤러리 둘째 줄 오른쪽 · 리본 드레스를 입고 앉은 신부 |
 | `assets/images/closing-portrait.webp` | 마지막 인사 · 어깨를 기댄 두 사람의 세로 사진 |
 
 공유 미리보기에는 표지 사진을 가로로 자른 `assets/images/social.jpg`(1200×630px)를 사용합니다. 사진을 교체할 때는 `config.js`와 `index.html`의 경로, 버전 값, 크기, 사진 설명을 함께 수정합니다.

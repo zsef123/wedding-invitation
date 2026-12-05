@@ -155,11 +155,6 @@ h2 {
   transform-origin: center top;
 }
 .portrait-bride img { object-position: 40% center; }
-.portrait-standing img {
-  object-position: center bottom;
-  transform: scale(1.28);
-  transform-origin: 52% bottom;
-}
 
 .location-section { padding-block: 3.25rem 4.5rem; scroll-margin-block-start: 2rem; }
 .ceremony-date { margin-block-start: 1.875rem; line-height: 1.85; }
