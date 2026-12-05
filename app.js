@@ -106,11 +106,6 @@
     });
   }
 
-  function phoneUrl(phone) {
-    const normalized = String(phone || "").replace(/[\s().-]/g, "");
-    return /^\+?\d{7,15}$/.test(normalized) ? `tel:${normalized}` : "";
-  }
-
   function renderMap() {
     const map = ceremony.map || {};
     const container = element("venue-map");
@@ -121,7 +116,16 @@
       image.src = imageUrl;
       image.alt = map.imageAlt || "예식장 약도";
       image.loading = "lazy";
-      container.replaceChildren(image);
+      image.decoding = "async";
+      const link = document.createElement("a");
+      link.className = "map-preview";
+      link.href = safeUrl(map.fullImage, true) || imageUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      const caption = document.createElement("span");
+      caption.textContent = "약도 크게 보기";
+      link.append(image, caption);
+      container.replaceChildren(link);
     } else if (embedUrl) {
       const frame = document.createElement("iframe");
       frame.src = embedUrl;
@@ -168,9 +172,15 @@
   function renderAccounts(id, accounts) {
     const container = element(id);
     const completeAccounts = (accounts || []).filter((account) => String(account.number || "").trim());
-    if (!completeAccounts.length) return;
-
     container.replaceChildren();
+    if (!completeAccounts.length) {
+      const message = document.createElement("p");
+      message.className = "empty-account";
+      message.textContent = "계좌 정보를 준비하고 있습니다.";
+      container.append(message);
+      return;
+    }
+
     completeAccounts.forEach((account) => {
       const row = document.createElement("div");
       row.className = "account";
@@ -241,8 +251,6 @@
 
   const textBindings = {
     "invitation-title": copy.invitationTitle,
-    "groom-contact": copy.groomContact,
-    "bride-contact": copy.brideContact,
     "location-title": copy.locationTitle,
     "naver-map": copy.naverMap,
     "kakao-map": copy.kakaoMap,
@@ -266,8 +274,6 @@
   setLines(element("closing-copy"), copy.closingLines);
   renderFamily("groom-family", couple.groom, "신랑");
   renderFamily("bride-family", couple.bride, "신부");
-  configureLink("groom-contact", phoneUrl(couple.groom.phone), "신랑 연락처를 준비하고 있습니다.");
-  configureLink("bride-contact", phoneUrl(couple.bride.phone), "신부 연락처를 준비하고 있습니다.");
   setPhoto(element("hero-photo"), photos.hero);
   setPhoto(element("closing-photo"), photos.closing);
   formatCeremony();

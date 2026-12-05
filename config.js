@@ -1,5 +1,5 @@
 // 이 파일의 문구와 정보를 수정하면 청첩장 화면에 반영됩니다.
-// 전화번호·주소·계좌는 실제 정보가 준비되었을 때 입력해 주세요.
+// 주소·계좌는 실제 정보가 준비되었을 때 입력해 주세요.
 // 카카오톡 등 링크 미리보기는 index.html의 og:* 메타 태그도 함께 수정해 주세요.
 // 공유 서비스는 JavaScript를 실행하지 않을 수 있어 메타 태그를 별도로 사용합니다.
 window.WEDDING_CONFIG = {
@@ -8,13 +8,11 @@ window.WEDDING_CONFIG = {
       name: "대웅",
       parents: [],
       relationship: "아들",
-      phone: "",
     },
     bride: {
       name: "수빈",
       parents: [],
       relationship: "딸",
-      phone: "",
     },
   },
 
@@ -28,8 +26,9 @@ window.WEDDING_CONFIG = {
     parking: "교통회관 지상·지하 주차장을 이용해 주세요.",
     map: {
       // 약도 이미지 경로 또는 HTTPS 지도 임베드 URL 중 하나를 입력합니다.
-      image: "",
-      imageAlt: "예식장 약도",
+      image: "assets/images/jamsil-map.webp",
+      imageAlt: "잠실역 8번·9번 출구와 더컨벤션 잠실 위치를 표시한 약도",
+      fullImage: "assets/images/jamsil-directions.jpg",
       embedUrl: "",
       // 비워 두면 주소를 이용한 지도 검색 링크가 생성됩니다.
       naverUrl: "https://map.naver.com/p/entry/place/13355247",
@@ -44,8 +43,6 @@ window.WEDDING_CONFIG = {
       ["저희 두 사람이 결혼합니다."],
       ["소중한 분들을 모시고", "그 기쁨을 함께 나누고 싶습니다."],
     ],
-    groomContact: "신랑에게 전화하기",
-    brideContact: "신부에게 전화하기",
     locationTitle: "오시는 길",
     addressPlaceholder: "예식장 주소를 준비하고 있습니다.",
     naverMap: "네이버지도에서 보기",
@@ -112,7 +109,7 @@ window.WEDDING_CONFIG = {
   accounts: {
     // 각 배열에 아래 모양의 항목을 추가합니다. 여러 가족의 계좌도 넣을 수 있습니다.
     // { holder: "예금주", bank: "은행명", number: "실제 계좌번호" }
-    groom: [],
+    groom: [{ bank: "KB국민은행", holder: "안대웅", number: "355 21 0272 312" }],
     bride: [],
   },
 

@@ -104,7 +104,6 @@ h2 {
 .families strong { margin-inline-start: 0.25em; font-weight: 500; }
 
 .button-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.625rem; }
-.contacts { margin-block-start: 2rem; }
 
 .outline-button {
   display: flex;
@@ -161,19 +160,12 @@ h2 {
 .venue-name { margin-block-start: 2.25rem; font-size: 1.375rem; font-weight: 600; line-height: 1.55; }
 .venue-address { margin-block-start: 0.5rem; font-size: 0.9375rem; color: var(--muted); white-space: pre-line; }
 
-.venue-map {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 16 / 9;
-  margin-block-start: 1.75rem;
-  background: #e7e3de;
-  color: #756f67;
-  font-size: 0.875rem;
-}
-
+.venue-map { margin-block-start: 1.75rem; }
 .venue-map:empty { display: none; }
-.venue-map img, .venue-map iframe { inline-size: 100%; block-size: 100%; min-block-size: 0; border: 0; }
-.venue-map img { object-fit: contain; }
+.venue-map iframe { display: block; inline-size: 100%; aspect-ratio: 16 / 9; border: 0; }
+.map-preview { display: block; color: var(--muted); text-align: end; text-decoration: none; }
+.map-preview img { display: block; inline-size: 100%; block-size: auto; }
+.map-preview span { display: inline-block; padding-block-start: 0.5rem; font-size: 0.8125rem; text-decoration: underline; text-underline-offset: 0.2em; }
 .map-actions { margin-block-start: 1.5rem; }
 .travel-info { margin-block-start: 2.75rem; padding-block-start: 1.75rem; border-block-start: 1px solid var(--line); }
 .travel-info > div + div { margin-block-start: 2.125rem; }

@@ -20,9 +20,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=veil2">
-    <script src="config.js?v=veil2" defer></script>
-    <script src="app.js?v=invitation3" defer></script>
+    <link rel="stylesheet" href="styles.css?v=directions1">
+    <script src="config.js?v=directions1" defer></script>
+    <script src="app.js?v=directions1" defer></script>
     <title>대웅 · 수빈의 결혼식에 초대합니다</title>
   </head>
   <body>
@@ -48,10 +48,6 @@
           <p id="groom-family">신랑 <strong>대웅</strong></p>
           <p id="bride-family">신부 <strong>수빈</strong></p>
         </div>
-        <div class="button-pair contacts">
-          <a id="groom-contact" class="outline-button" href="#" aria-disabled="true">신랑에게 전화하기</a>
-          <a id="bride-contact" class="outline-button" href="#" aria-disabled="true">신부에게 전화하기</a>
-        </div>
         <div id="gallery" class="gallery" aria-label="웨딩 사진">
           <button class="gallery-photo portrait-groom" type="button" data-photo-index="0" aria-label="사진 크게 보기, 작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑">
             <img src="assets/images/hero.webp?v=studio1" alt="작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑" width="1025" height="1536" loading="lazy" decoding="async">
@@ -73,7 +69,12 @@
         <p class="ceremony-date"><time id="ceremony-date" datetime="2027-03-07T11:00:00+09:00">2027년 3월 7일 일요일</time><br><span id="ceremony-time">오전 11시</span></p>
         <h3 id="venue-name" class="venue-name">더컨벤션 잠실</h3>
         <p id="venue-address" class="venue-address">서울 송파구 올림픽로 319, 교통회관</p>
-        <div id="venue-map" class="venue-map"></div>
+        <div id="venue-map" class="venue-map">
+          <a class="map-preview" href="assets/images/jamsil-directions.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="assets/images/jamsil-map.webp" alt="잠실역 8번·9번 출구와 더컨벤션 잠실 위치를 표시한 약도" width="1624" height="800" loading="lazy" decoding="async">
+            <span>약도 크게 보기</span>
+          </a>
+        </div>
         <div class="button-pair map-actions">
           <a id="naver-map" class="outline-button" href="https://map.naver.com/p/entry/place/13355247" target="_blank" rel="noopener noreferrer">네이버지도에서 보기</a>
           <a id="kakao-map" class="outline-button" href="https://map.kakao.com/link/to/%EB%8D%94%EC%BB%A8%EB%B2%A4%EC%85%98%20%EC%9E%A0%EC%8B%A4,37.515647,127.105467" target="_blank" rel="noopener noreferrer">카카오맵 길찾기</a>
@@ -96,7 +97,14 @@
         <div class="account-groups">
           <details>
             <summary><span id="groom-accounts-label">신랑 측 계좌</span><span class="expand-mark" aria-hidden="true"></span></summary>
-            <div id="groom-accounts" class="account-list"><p class="empty-account">계좌 정보를 준비하고 있습니다.</p></div>
+            <div id="groom-accounts" class="account-list">
+              <div class="account">
+                <div class="account-information">
+                  <p>KB국민은행 · 안대웅</p>
+                  <p class="account-number">355 21 0272 312</p>
+                </div>
+              </div>
+            </div>
           </details>
           <details>
             <summary><span id="bride-accounts-label">신부 측 계좌</span><span class="expand-mark" aria-hidden="true"></span></summary>
