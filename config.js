@@ -18,12 +18,12 @@ window.WEDDING_CONFIG = {
 
   ceremony: {
     // 시차가 포함된 ISO 날짜를 사용합니다. 한국 시간은 +09:00입니다.
-    dateTime: "2027-03-07T11:00:00+09:00",
+    dateTime: "2027-03-07T11:10:00+09:00",
     timeZone: "Asia/Seoul",
-    venue: "더컨벤션 잠실",
+    venue: "더컨벤션 잠실 3층 비스타홀",
     address: "서울 송파구 올림픽로 319, 교통회관",
     transit: "2호선 잠실역 8번 출구에서 약 300m\n8호선 잠실역 9번 출구에서 약 30m",
-    parking: "교통회관 지상·지하 주차장을 이용해 주세요.",
+    parking: "교통회관 지상·지하 주차장을 이용해 주세요.\n하객께는 2시간 무료 주차가 제공됩니다.\n\n내비게이션에 ‘서울 송파구 올림픽로 319’를 입력해 주세요.\n(구주소 · 서울 송파구 신천동 11-7)\n주차 후 3층 비스타홀로 올라오시면 됩니다.",
     map: {
       // 약도 이미지 경로 또는 HTTPS 지도 임베드 URL 중 하나를 입력합니다.
       image: "assets/images/jamsil-map.webp",
@@ -109,14 +109,30 @@ window.WEDDING_CONFIG = {
   accounts: {
     // 각 배열에 아래 모양의 항목을 추가합니다. 여러 가족의 계좌도 넣을 수 있습니다.
     // { holder: "예금주", bank: "은행명", number: "실제 계좌번호" }
-    groom: [{ bank: "KB국민은행", holder: "안대웅", number: "355 21 0272 312" }],
-    bride: [],
+    groom: [
+      {
+        bank: "KB국민은행",
+        holder: "안대웅",
+        number: "355 21 0272 312",
+        kakaoPayUrl: "https://qr.kakaopay.com/281006011142538090007361",
+        kakaoPayQrImage: "assets/images/kakaopay-groom-qr.png",
+      },
+    ],
+    bride: [
+      {
+        bank: "하나은행",
+        holder: "이수빈",
+        number: "22089095751307",
+        kakaoPayUrl: "https://qr.kakaopay.com/281006011188863911006488",
+        kakaoPayQrImage: "assets/images/kakaopay-bride-qr.png",
+      },
+    ],
   },
 
   share: {
     // 제목을 비우면 두 사람의 이름으로 만들어집니다.
     title: "",
-    text: "더컨벤션 잠실에서 뵙겠습니다.",
+    text: "2027년 3월 7일 일요일 오전 11시 10분, 더컨벤션 잠실 3층 비스타홀에서 뵙겠습니다.",
     url: "https://zsef123.github.io/wedding-invitation/",
   },
 };
