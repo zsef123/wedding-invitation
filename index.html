@@ -20,9 +20,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=guestphotos1">
+    <link rel="stylesheet" href="styles.css?v=staticgallery1">
     <script src="config.js?v=parking3" defer></script>
-    <script src="app.js?v=paydirect2" defer></script>
+    <script src="app.js?v=staticgallery1" defer></script>
     <title>대웅 · 수빈의 결혼식에 초대합니다</title>
   </head>
   <body>
@@ -49,18 +49,18 @@
           <p id="bride-family">신부 <strong>수빈</strong></p>
         </div>
         <div id="gallery" class="gallery" aria-label="웨딩 사진">
-          <button class="gallery-photo portrait-groom" type="button" data-photo-index="0" aria-label="사진 크게 보기, 작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑">
+          <div class="gallery-photo portrait-groom">
             <img src="assets/images/hero.webp?v=studio1" alt="작은 흰 꽃다발을 든 베이지색 정장 차림의 신랑" width="1025" height="1536" loading="lazy" decoding="async">
-          </button>
-          <button class="gallery-photo portrait-bride" type="button" data-photo-index="1" aria-label="사진 크게 보기, 어깨 너머로 돌아보는 신부">
+          </div>
+          <div class="gallery-photo portrait-bride">
             <img src="assets/images/gallery-main.webp?v=studio1" alt="어깨 너머로 돌아보는 신부" width="1536" height="1025" loading="lazy" decoding="async">
-          </button>
-          <button class="gallery-photo portrait-seated" type="button" data-photo-index="2" aria-label="사진 크게 보기, 베일을 쓰고 양손으로 턱을 괸 수빈">
+          </div>
+          <div class="gallery-photo portrait-seated">
             <img src="assets/images/gallery-hands.webp?v=veil2" alt="베일을 쓰고 양손으로 턱을 괸 수빈" width="540" height="540" loading="lazy" decoding="async">
-          </button>
-          <button class="gallery-photo portrait-seated" type="button" data-photo-index="3" aria-label="사진 크게 보기, 리본 장식 드레스를 입고 앉아 고개를 숙인 신부">
+          </div>
+          <div class="gallery-photo portrait-seated">
             <img src="assets/images/gallery-couple.webp?v=ribbon2" alt="리본 장식 드레스를 입고 앉아 고개를 숙인 신부" width="537" height="537" loading="lazy" decoding="async">
-          </button>
+          </div>
         </div>
         <div id="photos" class="guest-photos">
           <p>예식 날 찍으신 사진을 나눠 주세요.<br>저희가 미처 보지 못한 순간까지<br>오래도록 간직하겠습니다.</p>
@@ -137,18 +137,8 @@
           <button id="share-button" class="outline-button share-button" type="button">청첩장 공유하기</button>
         </footer>
       </section>
-      <noscript><p class="noscript-notice inset">사진을 크게 보거나 청첩장을 공유하려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+      <noscript><p class="noscript-notice inset">청첩장을 공유하려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
     </main>
-
-    <dialog id="photo-dialog" class="photo-dialog" aria-label="웨딩 사진 크게 보기">
-      <div class="photo-dialog-toolbar"><button id="close-photo" class="dialog-button" type="button" autofocus>닫기</button></div>
-      <img id="large-photo" class="large-photo" alt="">
-      <div class="photo-dialog-controls">
-        <button id="previous-photo" class="dialog-button" type="button" aria-label="이전 사진">← 이전</button>
-        <span id="photo-counter" aria-live="polite" aria-atomic="true"></span>
-        <button id="next-photo" class="dialog-button" type="button" aria-label="다음 사진">다음 →</button>
-      </div>
-    </dialog>
 
     <dialog id="copy-dialog" class="copy-dialog" aria-labelledby="copy-dialog-title">
       <form method="dialog">

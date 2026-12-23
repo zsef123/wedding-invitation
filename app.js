@@ -222,41 +222,22 @@
   }
 
   const galleryPhotos = photos.gallery || [];
-  const photoDialog = element("photo-dialog");
-  let currentPhoto = 0;
-
-  function showPhoto(index) {
-    currentPhoto = (index + galleryPhotos.length) % galleryPhotos.length;
-    setPhoto(element("large-photo"), galleryPhotos[currentPhoto]);
-    setText("photo-counter", `${currentPhoto + 1} / ${galleryPhotos.length}`);
-  }
 
   function renderGallery() {
     const gallery = element("gallery");
     gallery.replaceChildren();
-    galleryPhotos.forEach((photo, index) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "gallery-photo";
-      if (/^portrait-[a-z]+$/.test(photo.frameClass)) button.classList.add(photo.frameClass);
-      button.setAttribute("aria-label", `사진 크게 보기, ${photo.alt || `웨딩 사진 ${index + 1}`}`);
+    galleryPhotos.forEach((photo) => {
+      const frame = document.createElement("div");
+      frame.className = "gallery-photo";
+      if (/^portrait-[a-z]+$/.test(photo.frameClass)) frame.classList.add(photo.frameClass);
       const image = document.createElement("img");
       image.loading = "lazy";
       image.decoding = "async";
       setPhoto(image, photo);
-      button.append(image);
-      button.addEventListener("click", () => {
-        if (typeof photoDialog.showModal === "function") {
-          showPhoto(index);
-          openDialog(photoDialog);
-        } else {
-          window.open(safeUrl(photo.src, true), "_blank", "noopener,noreferrer");
-        }
-      });
-      gallery.append(button);
+      frame.append(image);
+      gallery.append(frame);
     });
-    element("previous-photo").hidden = galleryPhotos.length < 2;
-    element("next-photo").hidden = galleryPhotos.length < 2;
+
   }
 
   setText("couple-names", names);
@@ -299,20 +280,6 @@
   renderAccounts("groom-accounts", config.accounts?.groom);
   renderAccounts("bride-accounts", config.accounts?.bride);
   renderGallery();
-
-  element("close-photo").addEventListener("click", () => photoDialog.close());
-  element("previous-photo").addEventListener("click", () => showPhoto(currentPhoto - 1));
-  element("next-photo").addEventListener("click", () => showPhoto(currentPhoto + 1));
-  photoDialog.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") {
-      event.preventDefault();
-      showPhoto(currentPhoto - 1);
-    }
-    if (event.key === "ArrowRight") {
-      event.preventDefault();
-      showPhoto(currentPhoto + 1);
-    }
-  });
 
   document.querySelectorAll("dialog").forEach((dialog) => {
     dialog.addEventListener("close", () => document.body.classList.remove("modal-open"));
