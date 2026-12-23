@@ -176,7 +176,7 @@ h2 {
 .gift-description { margin-block-start: 1.5rem; font-size: 0.875rem; color: var(--muted); }
 .account-groups { margin-block-start: 2rem; border-block-start: 1px solid var(--line); }
 .account-groups > details { border-block-end: 1px solid var(--line); }
-.account-groups summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 60px; padding-block: 0.75rem; cursor: pointer; list-style: none; }
+.account-groups > details > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 60px; padding-block: 0.75rem; cursor: pointer; list-style: none; }
 .account-groups summary::-webkit-details-marker { display: none; }
 .expand-mark { position: relative; flex: 0 0 14px; inline-size: 14px; block-size: 14px; margin-inline-end: 0.25rem; }
 .expand-mark::before, .expand-mark::after { position: absolute; content: ""; background: #817567; }
@@ -186,15 +186,12 @@ details[open] > summary .expand-mark::after { display: none; }
 .account-list { padding-block: 0 1.25rem; }
 .empty-account { font-size: 0.875rem; color: var(--muted); }
 .account { display: flex; align-items: center; gap: 0.75rem; padding-block: 0.75rem; }
-.account + .account { border-block-start: 1px solid #e6e0d8; }
+.account + .account:not(.account-payment) { border-block-start: 1px solid #e6e0d8; }
 .account-information { flex: 1; min-inline-size: 0; font-size: 0.875rem; }
 .account-number { color: var(--muted); word-break: break-all; }
 .copy-account { flex: 0 0 auto; min-inline-size: 54px; }
-.account-payment { padding-block: 0.5rem 0.75rem; }
-.kakao-pay-button { background: #fee500; border-color: #fee500; color: #191919; text-decoration: none; }
-.payment-qr { margin-block-start: 0.5rem; }
-.payment-qr summary { justify-content: center; min-block-size: 44px; gap: 0.5rem; padding-block: 0.5rem; font-size: 0.875rem; color: var(--muted); }
-.payment-qr img { inline-size: min(216px, 100%); block-size: auto; aspect-ratio: 1; margin: 0.75rem auto 0; }
+.account-payment { min-block-size: max(calc(46px + 1.5rem), 4.5625rem); box-shadow: inset 0 1px #e6e0d8; }
+.account-payment .outline-button { min-inline-size: 54px; }
 
 .closing { padding-block-start: 4rem; text-align: center; }
 .closing-photo { inline-size: 100%; block-size: auto; }

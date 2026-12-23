@@ -115,7 +115,6 @@ window.WEDDING_CONFIG = {
         holder: "안대웅",
         number: "355 21 0272 312",
         kakaoPayUrl: "https://qr.kakaopay.com/281006011142538090007361",
-        kakaoPayQrImage: "assets/images/kakaopay-groom-qr.png",
       },
     ],
     bride: [
@@ -124,7 +123,6 @@ window.WEDDING_CONFIG = {
         holder: "이수빈",
         number: "22089095751307",
         kakaoPayUrl: "https://qr.kakaopay.com/281006011188863911006488",
-        kakaoPayQrImage: "assets/images/kakaopay-bride-qr.png",
       },
     ],
   },

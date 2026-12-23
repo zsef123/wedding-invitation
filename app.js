@@ -204,33 +204,18 @@
       const kakaoPayUrl = safeUrl(account.kakaoPayUrl);
       if (kakaoPayUrl) {
         const payment = document.createElement("div");
-        payment.className = "account-payment";
+        payment.className = "account account-payment";
+        const label = document.createElement("span");
+        label.className = "account-information";
+        label.textContent = "카카오페이";
         const link = document.createElement("a");
-        link.className = "outline-button kakao-pay-button";
+        link.className = "outline-button";
         link.href = kakaoPayUrl;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = "카카오페이로 송금";
-        payment.append(link);
-
-        const qrImageUrl = safeUrl(account.kakaoPayQrImage, true);
-        if (qrImageUrl) {
-          const details = document.createElement("details");
-          details.className = "payment-qr";
-          const summary = document.createElement("summary");
-          summary.textContent = "송금 QR 보기";
-          const mark = document.createElement("span");
-          mark.className = "expand-mark";
-          mark.setAttribute("aria-hidden", "true");
-          summary.append(mark);
-          const image = document.createElement("img");
-          image.src = qrImageUrl;
-          image.alt = `${account.holder || ""} 카카오페이 송금 QR코드`.trim();
-          image.loading = "lazy";
-          image.decoding = "async";
-          details.append(summary, image);
-          payment.append(details);
-        }
+        link.textContent = "송금";
+        link.setAttribute("aria-label", `${account.holder || ""} 카카오페이로 송금`.trim());
+        payment.append(label, link);
         container.append(payment);
       }
     });
