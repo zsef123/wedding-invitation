@@ -155,6 +155,9 @@ h2 {
 }
 .portrait-bride img { object-position: 40% center; }
 
+.guest-photos { margin-block-start: 2rem; font-size: 0.9375rem; line-height: 1.9; scroll-margin-block-start: 2rem; }
+.guest-photos .outline-button { inline-size: fit-content; margin: 1rem auto 0; padding-inline: 1.75rem; }
+
 .location-section { padding-block: 3.25rem 4.5rem; scroll-margin-block-start: 2rem; }
 .ceremony-date { margin-block-start: 1.875rem; line-height: 1.85; }
 .venue-name { margin-block-start: 2.25rem; font-size: 1.375rem; font-weight: 600; line-height: 1.55; }
